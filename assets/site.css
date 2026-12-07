@@ -31,8 +31,6 @@ header.sc::after{opacity:.75}
 #theme:hover{color:var(--acc)}
 #theme svg{width:15px;height:15px}
 .hero{display:grid;grid-template-columns:minmax(0,1fr) clamp(280px,31vw,400px);grid-template-areas:"tx ph";column-gap:clamp(28px,5vw,72px);row-gap:34px;align-items:center;padding:clamp(36px,6vw,72px) 0}
-.hero{position:relative;isolation:isolate}
-.hero::before{content:"";position:absolute;inset:clamp(4px,1vw,12px) 0;border-radius:32px;background:radial-gradient(60% 85% at 12% 25%,color-mix(in srgb,var(--acc) 10%,transparent),transparent 70%),radial-gradient(55% 80% at 88% 65%,color-mix(in srgb,var(--vio) 9%,transparent),transparent 72%);z-index:-1;pointer-events:none}
 .hero-text{grid-area:tx;min-width:0}
 .about-wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,470px);gap:clamp(28px,5vw,56px);align-items:start}
 .about-wrap .about{max-width:none}
