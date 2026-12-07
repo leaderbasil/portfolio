@@ -31,6 +31,7 @@ header.sc::after{opacity:.75}
 #theme:hover{color:var(--acc)}
 #theme svg{width:15px;height:15px}
 .hero{display:grid;grid-template-columns:minmax(0,1fr) clamp(280px,31vw,400px);grid-template-areas:"tx ph";column-gap:clamp(28px,5vw,72px);row-gap:34px;align-items:center;padding:clamp(36px,6vw,72px) 0}
+.hero{background:radial-gradient(50% 50% at 50% 42%,color-mix(in srgb,var(--acc) 9%,transparent),transparent 100%),radial-gradient(38% 44% at 62% 68%,color-mix(in srgb,var(--vio) 7%,transparent),transparent 100%)}
 .hero-text{grid-area:tx;min-width:0}
 .about-wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,470px);gap:clamp(28px,5vw,56px);align-items:start}
 .about-wrap .about{max-width:none}
