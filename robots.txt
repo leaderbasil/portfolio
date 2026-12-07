@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://leaderbasil.github.io/profilo/sitemap.xml
+Sitemap: https://leaderbasil.github.io/portfolio/sitemap.xml
