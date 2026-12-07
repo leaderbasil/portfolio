@@ -106,7 +106,7 @@ h2{font:700 clamp(26px,4vw,34px)/1.15 "Bricolage Grotesque",sans-serif;margin:0 
 .tools .tiles li{padding:7px 15px 7px 7px;font-size:15.5px;gap:10px}
 .tools .tiles li .ic{width:32px;height:32px}
 .tools .ic svg{width:20px;height:20px}
-.tools{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px}
+.tools{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:20px}
 .tools .card{padding:22px}.tools .card:hover{transform:translateY(-2px)}.tools .card.future{grid-column:1/-1}
 .tools h3{font-size:18px;margin:0 0 14px}
 .tools .tiles{margin:0}
