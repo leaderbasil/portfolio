@@ -137,6 +137,8 @@ h2{font:700 clamp(26px,4vw,34px)/1.15 "Bricolage Grotesque",sans-serif;margin:0 
 @media (hover:hover){.phones img:active{transform:scale(1.13) translateY(-8px)}}
 .showcase{margin-top:20px}.showcase:hover{transform:none}.showcase .note{margin:0 0 16px;color:var(--mute)}.showcase .phones img{height:clamp(320px,50vw,440px)}
 .phones{display:flex;gap:14px;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x proximity;padding:14px 12px 20px;margin:-6px -12px 0;scrollbar-width:thin}
+.phones img:first-child{margin-left:auto}
+.phones img:last-child{margin-right:auto}
 @media (hover:none){.phones{scroll-snap-type:none}}
 .phones img{transition:transform .55s cubic-bezier(.16,.8,.2,1),box-shadow .55s,border-color .55s;flex:none;height:300px;width:auto;border-radius:16px;border:1px solid var(--line);scroll-snap-align:start;background:#0b1226}
 .shot .dk{display:none}
